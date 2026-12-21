@@ -169,7 +169,12 @@ val motoIconPackPatch = patch(
     val inset by intOption(
         key = "inset",
         default = 24,
-        values = mapOf("Small icons (30%)" to 30, "Default (24%)" to 24, "Large icons (16%)" to 16),
+        values = mapOf(
+    "Small icons (30%)" to 30,
+    "Default (24%)" to 24,
+    "Large icons (16%)" to 16,
+    "Fill the mask, for full-tile packs like iGlass (14%)" to 14,
+),
         title = "Icon inset",
         description = "How far, in percent from 5 to 45, the artwork is shrunk inside the adaptive icon. " +
             "Larger values give smaller icons; about 24% keeps square artwork inside circle masks.",
